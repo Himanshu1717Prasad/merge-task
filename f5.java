@@ -1,5 +1,5 @@
 public class f5 {
     public static void main(String[] args) {
-        System.out.println("f5.file in feature branch");
+        System.out.println("f5.file updated in Hotfix branch");
     }
 }
